@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Blood Donation Application</title>
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f2f2f2;
+        }
+        h1 {
+            background-color: #d32f2f;
+            color: white;
+            padding: 10px;
+            text-align: center;
+        }
+        .box {
+            background-color: white;
+            width: 60%;
+            margin: 20px auto;
+            padding: 15px;
+            border: 1px solid #ccc;
+        }
+        input {
+            width: 95%;
+            padding: 8px;
+            margin: 5px 0;
+        }
+        button {
+            background-color: #d32f2f;
+            color: white;
+            padding: 8px 15px;
+            border: none;
+            cursor: pointer;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+        table, th, td {
+            border: 1px solid black;
+        }
+        th, td {
+            padding: 8px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Blood Donation Application</h1>
+
+<div class="box">
+    <h3>Donor Registration</h3>
+    Name:<br>
+    <input type="text" placeholder="Enter your name"><br>
+    Age:<br>
+    <input type="number" placeholder="Enter your age"><br>
+    Blood Group:<br>
+    <input type="text" placeholder="A+, B+, O+"><br>
+    Mobile Number:<br>
+    <input type="text" placeholder="Enter mobile number"><br><br>
+    <button>Register</button>
+</div>
+
+<div class="box">
+    <h3>Available Donors</h3>
+    <table>
+        <tr>
+            <th>Name</th>
+            <th>Blood Group</th>
+            <th>Contact</th>
+        </tr>
+        <tr>
+            <td>Rahul</td>
+            <td>O+</td>
+            <td>6382941032</td>
+        </tr>
+        <tr>
+            <td>Anita</td>
+            <td>A+</td>
+            <td>6382941032</td>
+        </tr>
+    </table>
+</div>
+
+</body>
+</html>
